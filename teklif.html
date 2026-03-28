@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fiyat Teklifi Al | Fethiye Elektrik</title>
+    <meta
+      name="description"
+      content="Fethiye Elektrik fiyat teklifi ve randevu talep formu. İş detayınızı bırakın, size telefon veya WhatsApp üzerinden dönüş yapılsın."
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="topbar">
+      <p>Kısa form ile randevu ve teklif talebi</p>
+      <a class="topbar-link" href="tel:+905555555555">Hemen Ara</a>
+    </div>
+    <header class="site-header">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">FE</span>
+        <span>
+          <strong>Fethiye Elektrik</strong>
+          <small>Teklif ve randevu sayfası</small>
+        </span>
+      </a>
+      <nav class="site-nav" aria-label="Ana menü">
+        <a href="index.html">Ana Sayfa</a>
+        <a href="hizmetler.html">Hizmetler</a>
+        <a href="hakkimda.html">Hakkımda</a>
+        <a href="teklif.html" aria-current="page">Teklif Al</a>
+        <a href="iletisim.html">İletişim</a>
+      </nav>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu">
+        Menü
+      </button>
+    </header>
+
+    <nav class="mobile-menu" id="mobile-menu" aria-label="Mobil menü">
+      <a href="index.html">Ana Sayfa</a>
+      <a href="hizmetler.html">Hizmetler</a>
+      <a href="hakkimda.html">Hakkımda</a>
+      <a href="teklif.html">Teklif Al</a>
+      <a href="iletisim.html">İletişim</a>
+    </nav>
+
+    <main class="page-shell">
+      <section class="page-hero">
+        <p class="eyebrow">Dönüşüm noktası</p>
+        <h1>Fiyat Teklifi Al</h1>
+        <p>
+          Form kısa tutuldu. Amaç detay toplamak değil, müşterinin iletişim bilgisi ve işin ana başlığını
+          almak. Geri kalan bilgi telefon veya WhatsApp üzerinden tamamlanır.
+        </p>
+      </section>
+
+      <section class="section">
+        <form class="quote-form" action="tesekkurler.html" method="get">
+          <div class="grid cards-2 form-grid">
+            <label>
+              İş Detayları
+              <textarea name="is_detayi" rows="6" placeholder="Arıza mı, montaj mı, yenileme mi? Kısaca yazın." required></textarea>
+            </label>
+            <label>
+              Adres / Konum
+              <input type="text" name="adres" placeholder="Mahalle veya konum bilgisi" required />
+            </label>
+            <label>
+              Ad Soyad
+              <input type="text" name="ad" placeholder="Adınız ve soyadınız" required />
+            </label>
+            <label>
+              Size Nasıl Dönelim?
+              <select name="donus" required>
+                <option value="">Seçiniz</option>
+                <option>Telefon ile arayın</option>
+                <option>WhatsApp'tan yazın</option>
+                <option>Her ikisi de olur</option>
+              </select>
+            </label>
+            <label>
+              Telefon Numaranız
+              <input type="tel" name="telefon" placeholder="05XX XXX XX XX" required />
+            </label>
+            <label>
+              Uygun olduğunuz saat
+              <input type="text" name="saat" placeholder="Örn. 14.00 sonrası" />
+            </label>
+          </div>
+          <div class="form-actions">
+            <button class="btn btn-primary" type="submit">Talebi Gönder</button>
+            <a class="btn btn-secondary" href="https://wa.me/905555555555">WhatsApp Alternatifi</a>
+          </div>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div>
+        <strong>Fethiye Elektrik</strong>
+        <p>Ücretsiz keşif ve teklif için kısa form.</p>
+      </div>
+      <div>
+        <a href="tel:+905555555555">Ara</a>
+        <a href="iletisim.html">İletişim</a>
+      </div>
+    </footer>
+
+    <a class="floating-cta" href="tel:+905555555555">Acil Arıza (7/24)</a>
+    <script src="script.js"></script>
+  </body>
+</html>
